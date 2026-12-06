@@ -49,7 +49,7 @@ export function SplashScreen({ onComplete }: SplashScreenProps) {
         {/* JB.svg Logo - Border removed, size increased */}
         <div className="mb-8 flex h-36 w-36 sm:h-40 sm:w-40 items-center justify-center rounded-3xl bg-[#131022] shadow-2xl backdrop-blur-xl p-5 transition-transform duration-700 hover:scale-105">
           <img
-            src="./thumbnails/JB.svg"
+            src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/thumbnails/JB.svg`}
             alt="JB Logo"
             className="h-full w-full object-contain"
           />

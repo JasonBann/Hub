@@ -27,6 +27,16 @@ function sanitizeHref(url: string): string {
   return '#';
 }
 
+function resolveThumbnailUrl(url: string): string {
+  if (!url) return '';
+  if (url.startsWith('http://') || url.startsWith('https://') || url.startsWith('data:')) {
+    return url;
+  }
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const cleanPath = url.replace(/^\.?\//, '');
+  return `${base}/${cleanPath}`;
+}
+
 export function ProjectCard({ project, index, onComingSoon }: ProjectCardProps) {
   const [hasImageError, setHasImageError] = useState(false);
 
@@ -67,7 +77,7 @@ export function ProjectCard({ project, index, onComingSoon }: ProjectCardProps) 
         <div className="relative aspect-[21/9] sm:aspect-[24/9] w-full overflow-hidden bg-[#0e0f1d]">
           {!hasImageError && project.thumbnail ? (
             <img
-              src={project.thumbnail}
+              src={resolveThumbnailUrl(project.thumbnail)}
               alt={project.title}
               loading="lazy"
               decoding="async"
@@ -138,7 +148,7 @@ export function ProjectCard({ project, index, onComingSoon }: ProjectCardProps) 
       <div className={`relative ${thumbAspectClass} w-full overflow-hidden bg-[#0e0f1d]`}>
         {!hasImageError && project.thumbnail ? (
           <img
-            src={project.thumbnail}
+            src={resolveThumbnailUrl(project.thumbnail)}
             alt={project.title}
             loading="lazy"
             decoding="async"

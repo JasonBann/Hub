@@ -27,7 +27,8 @@ export default function App() {
 
     async function loadConfig() {
       try {
-        const response = await fetch('./hub-config.json', { cache: 'no-store' });
+        const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+        const response = await fetch(`${base}/hub-config.json`, { cache: 'no-store' });
         if (!response.ok) return;
         const parsed: unknown = await response.json();
         if (active && isValidHubConfig(parsed)) {
