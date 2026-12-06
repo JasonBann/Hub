@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #1c75bc;
+      }
+
+      .cls-3 {
+        fill: #0a1932;
+      }
+    </style>
+  </defs>
+  <rect class="cls-3" width="1280" height="720"/>
+  <g>
+    <rect class="cls-2" x="396.44" y="116.44" width="487.11" height="487.11" rx="64" ry="64"/>
+    <path class="cls-1" d="M566.1,226.15h188.39l-10.42,65.53h-104.25l-6.7,42.44h88.61l-10.05,63.67h-87.87l-14.15,96.06h-84.14l40.58-267.69Z"/>
+  </g>
+</svg>

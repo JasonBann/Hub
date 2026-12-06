@@ -1,0 +1,96 @@
+{
+  "profile": {
+    "name": "Jason Bann",
+    "tagline": "Independent designer and hobbyist crafting tools, visual archives, and digital experiments.",
+    "sectionTitle": "",
+    "copyright": "Jason Bann"
+  },
+  "projects": [
+    {
+      "id": "Personal",
+      "title": "Jason Bann",
+      "description": "Independent designer and hobbyist, crafting tools, visuals, and digital experiments.",
+      "url": "https://jasonbann.github.io/CreativePortfolio/",
+      "thumbnail": "./thumbnails/Jason.svg",
+      "span": "col-span-1 sm:col-span-2 lg:col-span-3",
+      "badge": "Personal"
+    },
+    {
+      "id": "Wolf",
+      "title": "LoneWolf",
+      "description": "Experimental & Fun",
+      "url": "https://lonewolf-2077.github.io/App/",
+      "thumbnail": "./thumbnails/LoneWolf.svg",
+      "span": "col-span-1",
+      "badge": "Persona"
+    },
+    {
+      "id": "Ravnyx Studios",
+      "title": "Ravnyx Studios",
+      "description": "Freelance Brand",
+      "url": "coming-soon",
+      "thumbnail": "./thumbnails/Ravnyx.svg",
+      "span": "col-span-1",
+      "badge": "Coming Soon"
+    },
+    {
+      "id": "Open source",
+      "title": "Fabrica by LoneWolf",
+      "description": "Free Tools and Resources",
+      "url": "https://lonewolf-2077.github.io/Fabrica/",
+      "thumbnail": "./thumbnails/Fabrica.svg",
+      "span": "col-span-1",
+      "badge": "Tools"
+    },
+    {
+      "id": "northbound-notes",
+      "title": "Coming Soon",
+      "description": "Unknown",
+      "url": "coming-soon",
+      "thumbnail": "./thumbnails/Coming.svg",
+      "span": "col-span-1 sm:col-span-1 lg:col-span-[1.5]",
+      "badge": "Working Progress"
+    },
+    {
+      "id": "framegrid-showcase",
+      "title": "Coming Soon",
+      "description": "Unknown.",
+      "url": "coming-soon",
+      "thumbnail": "./thumbnails/Coming.svg",
+      "span": "col-span-1 sm:col-span-1 lg:col-span-[1.5]",
+      "badge": "Working Progress"
+    }
+  ],
+  "socials": [
+    {
+      "label": "Linktree",
+      "url": "https://linktr.ee/jason_bann",
+      "icon": "linktree"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/JasonBann",
+      "icon": "github"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/",
+      "icon": "instagram"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/",
+      "icon": "twitter"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/",
+      "icon": "youtube"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:hello@example.com",
+      "icon": "mail"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19132B"/>
+      <stop offset="55%" stop-color="#271433"/>
+      <stop offset="100%" stop-color="#0B0914"/>
+    </linearGradient>
+    <linearGradient id="route5" x1="180" y1="520" x2="1100" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB347"/>
+      <stop offset="55%" stop-color="#FF6B4A"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg5)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2">
+    <path d="M120 560 Q360 440 600 500 T1160 320"/>
+    <path d="M120 440 Q380 310 640 380 T1160 200"/>
+    <path d="M120 320 Q400 180 680 260 T1160 110"/>
+  </g>
+  <path d="M210 530 C360 510, 420 340, 590 360 C760 380, 810 210, 1050 200" stroke="url(#route5)" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 18"/>
+  <circle cx="210" cy="530" r="18" fill="#FFB347"/>
+  <circle cx="590" cy="360" r="14" fill="#FF2A85"/>
+  <circle cx="1050" cy="200" r="18" fill="#00E5FF"/>
+  <rect x="44" y="44" width="1192" height="632" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2"/>
+</svg>

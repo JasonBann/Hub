@@ -1,0 +1,8 @@
+{
+  "name": "Remix Project Hub — Creative \u0026 Web Directory",
+  "description": "A minimal, high-contrast personal project and social directory hub configured via JSON and ready for GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
