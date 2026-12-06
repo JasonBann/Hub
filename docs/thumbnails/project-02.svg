@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1280" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0914"/>
+      <stop offset="60%" stop-color="#1A1230"/>
+      <stop offset="100%" stop-color="#2B1438"/>
+    </linearGradient>
+    <linearGradient id="stroke2" x1="220" y1="120" x2="1060" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#FF2A85"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg2)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5">
+    <line x1="160" y1="0" x2="160" y2="720"/>
+    <line x1="400" y1="0" x2="400" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="880" y1="0" x2="880" y2="720"/>
+    <line x1="1120" y1="0" x2="1120" y2="720"/>
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+  </g>
+  <path d="M290 520 L430 190 L570 520 M340 410 L520 410" stroke="url(#stroke2)" stroke-width="26" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="650" y="190" width="210" height="330" rx="105" stroke="url(#stroke2)" stroke-width="26"/>
+  <line x1="940" y1="190" x2="940" y2="520" stroke="#F4F2F8" stroke-opacity="0.85" stroke-width="26"/>
+  <circle cx="940" cy="520" r="14" fill="#00E5FF"/>
+  <rect x="44" y="44" width="1192" height="632" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2"/>
+</svg>
